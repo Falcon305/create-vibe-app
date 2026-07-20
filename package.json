@@ -1,0 +1,23 @@
+{
+  "name": "create-vibe-app",
+  "version": "0.1.0",
+  "description": "Scaffold a secure, legally-complete Next.js app from vibe-starter",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "create-vibe-app": "index.mjs"
+  },
+  "files": ["index.mjs"],
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Falcon305/create-vibe-app.git"
+  },
+  "homepage": "https://github.com/Falcon305/vibe-starter",
+  "keywords": ["next", "nextjs", "starter", "template", "security", "vibe-coding", "claude-code"],
+  "dependencies": {
+    "giget": "^2.0.0"
+  }
+}
